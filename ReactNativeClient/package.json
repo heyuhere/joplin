@@ -9,20 +9,20 @@
     "test": "jest"
   },
   "dependencies": {
-    "form-data": "^2.1.4",
+    "form-data": "^2.5.6",
     "html-entities": "^1.2.1",
-    "markdown-it": "^8.4.0",
+    "markdown-it": "^14.2.0",
     "md5": "^2.2.1",
-    "moment": "^2.18.1",
+    "moment": "^2.30.1",
     "prop-types": "^15.6.0",
     "query-string": "4.3.4",
-    "react": "16.0.0-beta.5",
-    "react-native": "0.49.0",
+    "react": "16.14.0",
+    "react-native": "0.86.0",
     "react-native-action-button": "^2.6.9",
     "react-native-datepicker": "^1.6.0",
-    "react-native-dialogbox": "^0.6.6",
-    "react-native-document-picker": "^2.1.0",
-    "react-native-dropdownalert": "^3.1.2",
+    "react-native-dialogbox": "^0.6.10",
+    "react-native-document-picker": "^9.3.1",
+    "react-native-dropdownalert": "^5.2.0",
     "react-native-fetch-blob": "^0.10.6",
     "react-native-fs": "^2.8.5",
     "react-native-image-picker": "^0.26.7",
@@ -33,16 +33,16 @@
     "react-native-push-notification": "^3.0.1",
     "react-native-side-menu": "^1.1.3",
     "react-native-sqlite-storage": "3.3.*",
-    "react-native-vector-icons": "^4.4.2",
+    "react-native-vector-icons": "^10.3.0",
     "react-redux": "4.4.8",
     "redux": "3.6.0",
-    "uuid": "^3.0.1"
+    "uuid": "^14.0.1"
   },
   "devDependencies": {
-    "babel-jest": "19.0.0",
+    "babel-jest": "30.4.1",
     "babel-preset-react-native": "1.9.1",
-    "jest": "19.0.2",
-    "react-test-renderer": "16.0.0-alpha.6"
+    "jest": "30.4.2",
+    "react-test-renderer": "16.14.0"
   },
   "jest": {
     "preset": "react-native"
